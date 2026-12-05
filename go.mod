@@ -3,7 +3,7 @@ module github.com/maxb1906/plumier
 go 1.27.4
 
 require (
-	github.com/maxb1906/socle/v2 v2.0.0
+	github.com/maxb1906/socle/v2 v2.1.0
 	golang.org/x/sys v0.50.0
 )
 
@@ -38,5 +38,3 @@ require (
 	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
-
-replace github.com/maxb1906/socle/v2 => ../../socle
